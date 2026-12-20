@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PS &amp; Cafe — برنامج الكاشير للكافيه والبلايستيشن</title>
+<meta name="description" content="برنامج كاشير عربي للكافيه والبلايستيشن والمطعم. جرّبه 7 أيام ببلاش، ويشتغل من غير نت.">
+<style>
+  :root { --bg:#0b1020; --panel:#141b33; --line:#26304f; --text:#eef1fb; --muted:#a9b2cf; --accent:#f2a07b; }
+  * { box-sizing:border-box }
+  body { margin:0; font:18px/1.7 "Segoe UI", Tahoma, sans-serif; color:var(--text);
+         background:radial-gradient(1200px 600px at 85% -10%, #1d2a5c 0, transparent 60%), var(--bg); }
+  main { max-width:960px; margin:0 auto; padding:40px 20px 80px }
+  h1 { font-size:2.6rem; margin:0 0 8px } h2 { font-size:1.6rem; margin:48px 0 16px }
+  .lead { color:var(--muted); font-size:1.25rem; margin:0 0 28px }
+  .button { display:inline-flex; align-items:center; gap:10px; min-height:64px; padding:0 32px; border-radius:999px;
+            background:var(--accent); color:#1a1208; font-weight:700; font-size:1.25rem; text-decoration:none }
+  .button.ghost { background:transparent; color:var(--text); border:1px solid var(--line) }
+  .row { display:flex; flex-wrap:wrap; gap:14px; align-items:center }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:20px; padding:22px }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; counter-reset:s }
+  .steps .card::before { counter-increment:s; content:counter(s); display:grid; place-items:center; width:44px; height:44px;
+            border-radius:50%; background:var(--accent); color:#1a1208; font-weight:800; margin-bottom:10px }
+  .muted { color:var(--muted) } .small { font-size:.9rem }
+  code { direction:ltr; display:block; overflow-wrap:anywhere; background:#0a0f1f; border:1px solid var(--line); border-radius:12px; padding:10px 12px; font-size:.85rem }
+  ul { padding-inline-start:22px } li { margin:6px 0 }
+  iframe { width:100%; height:70vh; border:1px solid var(--line); border-radius:16px; background:#fff }
+  footer { margin-top:56px; color:var(--muted); font-size:.95rem }
+</style>
+</head>
+<body>
+<main>
+  <h1>☕ PS &amp; Cafe</h1>
+  <p class="lead">برنامج الكاشير للكافيه والبلايستيشن والمطعم. بالعربي، سهل لأي موظف، ويشتغل من غير نت.</p>
+  <div class="row">
+    <a class="button" href="https://github.com/ConMoSoM/ps-cafe/releases/latest/download/PsCafe-Setup.exe">⬇️ نزّل البرنامج وجرّبه 7 أيام ببلاش</a>
+    <a class="button ghost" href="presentation/PS-Cafe-presentation-ar.pdf">📄 عرض البرنامج (PDF)</a>
+    <a class="button ghost" href="https://pscafe-demo.azurewebsites.net">🌐 جرّبه أونلاين</a>
+  </div>
+  <p class="muted small">ويندوز 10 أو 11 (64 بت) · حجم الملف حوالي 120 ميجا · فيه البرنامج وقاعدة البيانات (Microsoft SQL Server LocalDB) جاهزين.</p>
+
+  <h2>3 خطوات بس</h2>
+  <div class="steps">
+    <div class="card"><strong>نزّل وافتح الملف</strong><br><span class="muted">دوس مرتين على PsCafe-Setup.exe، ووافق على رسالة ويندوز. التثبيت مش محتاج نت.</span></div>
+    <div class="card"><strong>اعمل حساب المدير</strong><br><span class="muted">البرنامج يفتح لوحده. اكتب اسمك ورقمك السري.</span></div>
+    <div class="card"><strong>ابدأ التجربة</strong><br><span class="muted">من الإعدادات › الاشتراك اكتب اسم المحل ورقم موبايلك ودوس «ابدأ التجربة». محتاج نت المرة دي بس، وبعدها البرنامج شغال كله 7 أيام من غير نت.</span></div>
+  </div>
+
+  <h2>أمان الملف</h2>
+  <div class="card">
+    <ul>
+      <li>قبل ما البرنامج يتثبت، بيتأكد إن كل ملف جوه الحزمة سليم ومتغيرش (بصمة SHA-256)، وإن قاعدة البيانات موقّعة من Microsoft.</li>
+      <li>لو ويندوز قال «Windows protected your PC»: دوس <b>More info</b> وبعدين <b>Run anyway</b>. ده بيظهر لأن الملف لسه مش موقّع بشهادة شركة.</li>
+      <li>عشان تتأكد إن الملف اللي نزّلته هو الأصلي، بصمته لازم تكون:</li>
+    </ul>
+    <code>SHA-256: 0646FD613C513DF575F6BC7B18DF6C1818AACED6015EDA1409DC18E89136237D</code>
+    <p class="muted small">تقدر تشوف بصمة الملف من PowerShell: <span dir="ltr">Get-FileHash .\PsCafe-Setup.exe</span></p>
+  </div>
+
+  <h2>عرض البرنامج</h2>
+  <iframe src="presentation/PS-Cafe-presentation-ar.pdf" title="عرض برنامج PS &amp; Cafe"></iframe>
+
+  <h2>بعد التجربة</h2>
+  <div class="card muted">بعد الـ 7 أيام، البرنامج يقفل فتح ترابيزات وطلبات جديدة لحد ما تشترك. الحسابات المفتوحة تتقفل عادي، والتقارير وبياناتك كلها محفوظة على جهازك. كلّمنا عشان تشترك وتاخد كود التفعيل.</div>
+
+  <footer>© PS &amp; Cafe</footer>
+</main>
+</body>
+</html>
