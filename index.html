@@ -3,37 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PS &amp; Cafe — برنامج الكاشير للكافيه والبلايستيشن</title>
+<title>Beyond IT — برنامج الكاشير للكافيه والبلايستيشن</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1a0509">
 <meta name="description" content="برنامج كاشير عربي للكافيه والبلايستيشن والمطعم. جرّبه 7 أيام ببلاش، ويشتغل من غير نت.">
 <style>
-  :root { --bg:#0b1020; --panel:#141b33; --line:#26304f; --text:#eef1fb; --muted:#a9b2cf; --accent:#f2a07b; }
+  :root { --bg:#1a0509; --panel:#2b0b12; --line:#4a1d27; --text:#fbf1e4; --muted:#dcc4b4; --accent:#f3dcc0; --maroon:#520a15; }
+  @font-face { font-family:Anton; src:url(presentation/Anton.woff2) format("woff2") }
   * { box-sizing:border-box }
   body { margin:0; font:18px/1.7 "Segoe UI", Tahoma, sans-serif; color:var(--text);
-         background:radial-gradient(1200px 600px at 85% -10%, #1d2a5c 0, transparent 60%), var(--bg); }
+         background:radial-gradient(1200px 600px at 85% -10%, #6e1222 0, transparent 60%), var(--bg); }
   main { max-width:960px; margin:0 auto; padding:40px 20px 80px }
   h1 { font-size:2.6rem; margin:0 0 8px } h2 { font-size:1.6rem; margin:48px 0 16px }
   .lead { color:var(--muted); font-size:1.25rem; margin:0 0 28px }
   .button { display:inline-flex; align-items:center; gap:10px; min-height:64px; padding:0 32px; border-radius:999px;
-            background:var(--accent); color:#1a1208; font-weight:700; font-size:1.25rem; text-decoration:none }
+            background:var(--accent); color:#3d0710; font-weight:700; font-size:1.25rem; text-decoration:none }
   .button.ghost { background:transparent; color:var(--text); border:1px solid var(--line) }
   .row { display:flex; flex-wrap:wrap; gap:14px; align-items:center }
   .card { background:var(--panel); border:1px solid var(--line); border-radius:20px; padding:22px }
   .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; counter-reset:s }
   .steps .card::before { counter-increment:s; content:counter(s); display:grid; place-items:center; width:44px; height:44px;
-            border-radius:50%; background:var(--accent); color:#1a1208; font-weight:800; margin-bottom:10px }
+            border-radius:50%; background:var(--accent); color:#3d0710; font-weight:800; margin-bottom:10px }
   .muted { color:var(--muted) } .small { font-size:.9rem }
-  code { direction:ltr; display:block; overflow-wrap:anywhere; background:#0a0f1f; border:1px solid var(--line); border-radius:12px; padding:10px 12px; font-size:.85rem }
+  code { direction:ltr; display:block; overflow-wrap:anywhere; background:#12030600; border:1px solid var(--line); border-radius:12px; padding:10px 12px; font-size:.85rem }
   ul { padding-inline-start:22px } li { margin:6px 0 }
   .preview img { display:block; width:100%; border:1px solid var(--line); border-radius:16px }
+  .brand { display:flex; align-items:center; gap:16px; justify-content:flex-end; color:#f6e3c8; margin-bottom:12px }
+  .brand .word { font-family:Anton, Impact, sans-serif; font-size:3.2rem; line-height:1 }
+  .brand .tag { letter-spacing:.14em; font-size:.95rem; opacity:.9 }
   footer { margin-top:56px; color:var(--muted); font-size:.95rem }
 </style>
 </head>
 <body>
 <main>
-  <h1>☕ PS &amp; Cafe</h1>
+  <header class="brand" dir="ltr"><svg viewBox="12 4 70 100" width="56" height="80" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 21 L52 41"/><path d="M23.5 23 V75 L28.5 73"/><path d="M28 9 L60 29 L40 64 L75 71 L36 100 L40 64"/></svg><div><div class="word">Beyond IT</div><div class="tag">Built For What’s Next</div></div></header>
   <p class="lead">برنامج الكاشير للكافيه والبلايستيشن والمطعم. بالعربي، سهل لأي موظف، ويشتغل من غير نت.</p>
   <div class="row">
-    <a class="button" href="https://github.com/ConMoSoM/ps-cafe/releases/latest/download/PsCafe-Setup.exe">⬇️ نزّل البرنامج وجرّبه 7 أيام ببلاش</a>
+    <a class="button" href="https://github.com/ConMoSoM/ps-cafe/releases/latest/download/BeyondIT-Setup.exe">⬇️ نزّل البرنامج وجرّبه 7 أيام ببلاش</a>
     <a class="button ghost" href="presentation/">🖥️ عرض البرنامج</a>
     <a class="button ghost" href="https://pscafe-demo.azurewebsites.net">🌐 جرّبه أونلاين</a>
   </div>
@@ -41,7 +47,7 @@
 
   <h2>3 خطوات بس</h2>
   <div class="steps">
-    <div class="card"><strong>نزّل وافتح الملف</strong><br><span class="muted">دوس مرتين على PsCafe-Setup.exe، ووافق على رسالة ويندوز. التثبيت مش محتاج نت.</span></div>
+    <div class="card"><strong>نزّل وافتح الملف</strong><br><span class="muted">دوس مرتين على BeyondIT-Setup.exe، ووافق على رسالة ويندوز. التثبيت مش محتاج نت.</span></div>
     <div class="card"><strong>اعمل حساب المدير</strong><br><span class="muted">البرنامج يفتح لوحده. اكتب اسمك ورقمك السري.</span></div>
     <div class="card"><strong>ابدأ التجربة</strong><br><span class="muted">من الإعدادات › الاشتراك اكتب اسم المحل ورقم موبايلك ودوس «ابدأ التجربة». محتاج نت المرة دي بس، وبعدها البرنامج شغال كله 7 أيام من غير نت.</span></div>
   </div>
@@ -53,12 +59,12 @@
       <li>لو ويندوز قال «Windows protected your PC»: دوس <b>More info</b> وبعدين <b>Run anyway</b>. ده بيظهر لأن الملف لسه مش موقّع بشهادة شركة.</li>
       <li>عشان تتأكد إن الملف اللي نزّلته هو الأصلي، بصمته لازم تكون:</li>
     </ul>
-    <code>SHA-256: 0646FD613C513DF575F6BC7B18DF6C1818AACED6015EDA1409DC18E89136237D</code>
-    <p class="muted small">تقدر تشوف بصمة الملف من PowerShell: <span dir="ltr">Get-FileHash .\PsCafe-Setup.exe</span></p>
+    <code>SHA-256: FDCB4EB43DBA7F4F396F51A4DFFA5FDE36470ACF2255FBE336F84C9FF7CA0785</code>
+    <p class="muted small">تقدر تشوف بصمة الملف من PowerShell: <span dir="ltr">Get-FileHash .\BeyondIT-Setup.exe</span></p>
   </div>
 
   <h2>عرض البرنامج</h2>
-  <a class="preview" href="presentation/"><img src="presentation/img/a-floor-bill.jpg" alt="الشاشة الرئيسية في برنامج PS &amp; Cafe" loading="lazy"></a>
+  <a class="preview" href="presentation/"><img src="presentation/img/a-floor-bill.jpg" alt="الشاشة الرئيسية في برنامج Beyond IT" loading="lazy"></a>
   <div class="row" style="margin-top:16px">
     <a class="button" href="presentation/">🖥️ افتح العرض الكامل (25 شريحة)</a>
     <a class="button ghost" href="presentation/PS-Cafe-presentation-ar.pdf">📄 نزّله PDF</a>
@@ -67,7 +73,7 @@
   <h2>بعد التجربة</h2>
   <div class="card muted">بعد الـ 7 أيام، البرنامج يقفل فتح ترابيزات وطلبات جديدة لحد ما تشترك. الحسابات المفتوحة تتقفل عادي، والتقارير وبياناتك كلها محفوظة على جهازك. كلّمنا عشان تشترك وتاخد كود التفعيل.</div>
 
-  <footer>© PS &amp; Cafe</footer>
+  <footer>© Beyond IT · Built For What’s Next</footer>
 </main>
 </body>
 </html>
