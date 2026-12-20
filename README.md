@@ -4,6 +4,6 @@
 
 - **الصفحة:** https://conmosom.github.io/ps-cafe/
 - **التحميل:** [PsCafe-Setup.exe](https://github.com/ConMoSoM/ps-cafe/releases/latest/download/PsCafe-Setup.exe) (ويندوز 10 أو 11، 64 بت)
-- **عرض البرنامج:** [PDF](presentation/PS-Cafe-presentation-ar.pdf)
+- **عرض البرنامج:** [صفحة ويب](https://conmosom.github.io/ps-cafe/presentation/) · [PDF](presentation/PS-Cafe-presentation-ar.pdf)
 
 This repository holds only the public download page and the installer. The source code is private.
