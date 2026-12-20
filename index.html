@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar-LY" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,46 +32,47 @@
   .brand .word { font-family:Anton, Impact, sans-serif; font-size:3.2rem; line-height:1 }
   .brand .tag { letter-spacing:.14em; font-size:.95rem; opacity:.9 }
   footer { margin-top:56px; color:var(--muted); font-size:.95rem }
-</style>
+.lang{position:fixed;top:12px;left:12px;z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(26,5,9,.92);border:1px solid #5a1a26;font-family:Tajawal,"Segoe UI",sans-serif}.lang a{min-height:44px;min-width:64px;display:inline-grid;place-items:center;padding:0 14px;border-radius:999px;color:#fbf1e4;text-decoration:none;font-weight:700;font-size:16px}.lang a[aria-current]{background:#f3dcc0;color:#3d0710}@media (max-width:700px){body > .lang{position:static;margin:12px auto 0;width:max-content}}</style>
 </head>
 <body>
+<nav class="lang" aria-label="اللهجة"><a href="./" aria-current="page">ليبي</a><a href="eg/">مصري</a></nav>
 <main>
   <header class="brand" dir="ltr"><svg viewBox="12 4 70 100" width="56" height="80" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 21 L52 41"/><path d="M23.5 23 V75 L28.5 73"/><path d="M28 9 L60 29 L40 64 L75 71 L36 100 L40 64"/></svg><div><div class="word">Beyond IT</div><div class="tag">Built For What’s Next</div></div></header>
-  <p class="lead">برنامج الكاشير للكافيه والبلايستيشن والمطعم. بالعربي، سهل لأي موظف، ويشتغل من غير نت.</p>
+  <p class="lead">برنامج الكاشير للكافيه والبلايستيشن والمطعم. بالعربي، ساهل لأي خدّام، ويخدم من غير نت.</p>
   <div class="row">
-    <a class="button" href="https://github.com/ConMoSoM/ps-cafe/releases/latest/download/BeyondIT-Setup.exe">⬇️ نزّل البرنامج وجرّبه 7 أيام ببلاش</a>
+    <a class="button" href="https://github.com/ConMoSoM/ps-cafe/releases/latest/download/BeyondIT-Setup.exe">⬇️ نزّل البرنامج وجرّبه 7 أيام بلاش</a>
     <a class="button ghost" href="presentation/">🖥️ عرض البرنامج</a>
     <a class="button ghost" href="https://pscafe-demo.azurewebsites.net">🌐 جرّبه أونلاين</a>
   </div>
-  <p class="muted small">ويندوز 10 أو 11 (64 بت) · حجم الملف حوالي 120 ميجا · فيه البرنامج وقاعدة البيانات (Microsoft SQL Server LocalDB) جاهزين.</p>
+  <p class="muted small">ويندوز 10 ولا 11 (64 بت) · حجم الملف تقريبًا 120 ميجا · فيه البرنامج وقاعدة البيانات (Microsoft SQL Server LocalDB) جاهزين.</p>
 
   <h2>3 خطوات بس</h2>
   <div class="steps">
-    <div class="card"><strong>نزّل وافتح الملف</strong><br><span class="muted">دوس مرتين على BeyondIT-Setup.exe، ووافق على رسالة ويندوز. التثبيت مش محتاج نت.</span></div>
-    <div class="card"><strong>اعمل حساب المدير</strong><br><span class="muted">البرنامج يفتح لوحده. اكتب اسمك ورقمك السري.</span></div>
-    <div class="card"><strong>ابدأ التجربة</strong><br><span class="muted">من الإعدادات › الاشتراك اكتب اسم المحل ورقم موبايلك ودوس «ابدأ التجربة». محتاج نت المرة دي بس، وبعدها البرنامج شغال كله 7 أيام من غير نت.</span></div>
+    <div class="card"><strong>نزّل وافتح الملف</strong><br><span class="muted">اضغط مرتين على BeyondIT-Setup.exe، ووافق على رسالة ويندوز. التثبيت ما يحتاجش نت.</span></div>
+    <div class="card"><strong>دير حساب المدير</strong><br><span class="muted">البرنامج يفتح بروحه. اكتب اسمك ورقمك السري.</span></div>
+    <div class="card"><strong>ابدا التجربة</strong><br><span class="muted">من الإعدادات › الاشتراك اكتب اسم المحل ورقم موبايلك واضغط «ابدا التجربة». تحتاج نت المرة هذي بس، ومن بعدها البرنامج يخدم كامل 7 أيام من غير نت.</span></div>
   </div>
 
   <h2>أمان الملف</h2>
   <div class="card">
     <ul>
-      <li>قبل ما البرنامج يتثبت، بيتأكد إن كل ملف جوه الحزمة سليم ومتغيرش (بصمة SHA-256)، وإن قاعدة البيانات موقّعة من Microsoft.</li>
-      <li>لو ويندوز قال «Windows protected your PC»: دوس <b>More info</b> وبعدين <b>Run anyway</b>. ده بيظهر لأن الملف لسه مش موقّع بشهادة شركة.</li>
-      <li>عشان تتأكد إن الملف اللي نزّلته هو الأصلي، بصمته لازم تكون:</li>
+      <li>قبل ما البرنامج يتثبّت، يتأكد إن كل ملف داخل الحزمة سليم وما تبدّلش (بصمة SHA-256)، وإن قاعدة البيانات موقّعة من Microsoft.</li>
+      <li>لو ويندوز قال «Windows protected your PC»: اضغط <b>More info</b> ومن بعد <b>Run anyway</b>. هذا يطلع لأن الملف مازال مش موقّع بشهادة شركة.</li>
+      <li>باش تتأكد إن الملف اللي نزّلته هو الأصلي، بصمته لازم تكون:</li>
     </ul>
     <code>SHA-256: FDCB4EB43DBA7F4F396F51A4DFFA5FDE36470ACF2255FBE336F84C9FF7CA0785</code>
     <p class="muted small">تقدر تشوف بصمة الملف من PowerShell: <span dir="ltr">Get-FileHash .\BeyondIT-Setup.exe</span></p>
   </div>
 
   <h2>عرض البرنامج</h2>
-  <a class="preview" href="presentation/"><img src="presentation/img/a-floor-bill.jpg" alt="الشاشة الرئيسية في برنامج Beyond IT" loading="lazy"></a>
+  <a class="preview" href="presentation/"><img src="presentation/img-ly/a-floor-bill.jpg" alt="الشاشة الرئيسية في برنامج Beyond IT" loading="lazy"></a>
   <div class="row" style="margin-top:16px">
     <a class="button" href="presentation/">🖥️ افتح العرض الكامل (25 شريحة)</a>
     <a class="button ghost" href="presentation/PS-Cafe-presentation-ar.pdf">📄 نزّله PDF</a>
   </div>
 
   <h2>بعد التجربة</h2>
-  <div class="card muted">بعد الـ 7 أيام، البرنامج يقفل فتح ترابيزات وطلبات جديدة لحد ما تشترك. الحسابات المفتوحة تتقفل عادي، والتقارير وبياناتك كلها محفوظة على جهازك. كلّمنا عشان تشترك وتاخد كود التفعيل.</div>
+  <div class="card muted">بعد الـ 7 أيام، البرنامج يسكّر فتح طاولات وطلبات جديدة لين تشترك. الحسابات المفتوحة تتسكّر عادي، والتقارير وبياناتك كلها محفوظة على جهازك. كلّمنا باش تشترك وتاخذ كود التفعيل.</div>
 
   <footer>© Beyond IT · Built For What’s Next</footer>
 </main>
