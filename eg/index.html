@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar-EG" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -35,16 +35,16 @@
 .lang{position:fixed;top:12px;left:12px;z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(26,5,9,.92);border:1px solid #5a1a26;font-family:Tajawal,"Segoe UI",sans-serif}.lang a{min-height:44px;min-width:64px;display:inline-grid;place-items:center;padding:0 14px;border-radius:999px;color:#fbf1e4;text-decoration:none;font-weight:700;font-size:16px}.lang a[aria-current]{background:#f3dcc0;color:#3d0710}@media (max-width:700px){body > .lang{position:static;margin:12px auto 0;width:max-content}}</style>
 </head>
 <body>
-<nav class="lang" aria-label="اللهجة"><a href="../">ليبي</a><a href="./" aria-current="page">مصري</a></nav>
+<nav class="lang" aria-label="اللهجة"><a href="../" hreflang="ar-LY">ليبي</a><a href="./" hreflang="ar-EG" aria-current="page">مصري</a><a href="../sa/" hreflang="ar-SA">سعودي</a></nav>
 <main>
   <header class="brand" dir="ltr"><svg viewBox="12 4 70 100" width="56" height="80" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 21 L52 41"/><path d="M23.5 23 V75 L28.5 73"/><path d="M28 9 L60 29 L40 64 L75 71 L36 100 L40 64"/></svg><div><div class="word">Beyond IT</div><div class="tag">Built For What’s Next</div></div></header>
-  <p class="lead">برنامج الكاشير للكافيه والبلايستيشن والمطعم. بالعربي، سهل لأي موظف، ويشتغل من غير نت.</p>
+  <p class="lead">برنامج كاشير للكافيه والبلايستيشن والمطعم. الزبون يطلب من موبايله، والكاشير يسمع رقم الترابيزة والطلب ويوافق عليه.</p>
   <div class="row">
-    <a class="button" href="https://github.com/beyondit-app/beyondit-app.github.io/releases/download/v1.4.0/BeyondIT-Setup.exe">⬇️ نزّل البرنامج وجرّبه 7 أيام ببلاش</a>
+    <a class="button" href="https://github.com/beyondit-app/beyondit-app.github.io/releases/download/v1.5.0/BeyondIT-Setup.exe">⬇️ نزّل البرنامج وجرّبه 7 أيام ببلاش</a>
     <a class="button ghost" href="presentation/">🖥️ عرض البرنامج</a>
-    <a class="button ghost" href="https://pscafe-demo.azurewebsites.net">🌐 جرّبه أونلاين</a>
+    <a class="button ghost" href="https://pscafe-demo.azurewebsites.net/?lang=ar-EG">🌐 جرّبه أونلاين</a>
   </div>
-  <p class="muted small">الإصدار <bdi dir="ltr">1.4.0</bdi> · ويندوز 10 أو 11 (64 بت) · حجم الملف حوالي 120 ميجا · فيه البرنامج وقاعدة البيانات (Microsoft SQL Server LocalDB) جاهزين.</p>
+  <p class="muted small">الإصدار <bdi dir="ltr">1.5.0</bdi> · ويندوز 10 أو 11 (64 بت) · حجم الملف حوالي 120 ميجا · فيه البرنامج وقاعدة البيانات (Microsoft SQL Server LocalDB) جاهزين.</p>
 
   <h2>3 خطوات بس</h2>
   <div class="steps">
@@ -57,18 +57,18 @@
   <div class="card">
     <ul>
       <li>قبل ما البرنامج يتثبت، بيتأكد إن كل ملف جوه الحزمة سليم ومتغيرش (بصمة SHA-256)، وإن قاعدة البيانات موقّعة من Microsoft.</li>
-      <li>لو ويندوز قال «Windows protected your PC»: دوس <b>More info</b> وبعدين <b>Run anyway</b>. ده بيظهر لأن الملف لسه مش موقّع بشهادة شركة.</li>
+      <li>المثبّت غير موقّع بشهادة ناشر. تحقّق من مصدر الملف وبصمته قبل التثبيت.</li>
       <li>عشان تتأكد إن الملف اللي نزّلته هو الأصلي، بصمته لازم تكون:</li>
     </ul>
-    <code>SHA-256: 485AEC1669B27C594E5F52497D3BD3ED2FB443CD5ACA760C7AB80AF9230862F9</code>
+    <code>SHA-256: AAF0AB05D95A3DDE607157558066675C85B2A23CDFE85DBB54FB50B7CADA1C4C</code>
     <p class="muted small">تقدر تشوف بصمة الملف من PowerShell: <span dir="ltr">Get-FileHash .\BeyondIT-Setup.exe</span></p>
   </div>
 
   <h2>عرض البرنامج</h2>
   <a class="preview" href="presentation/"><img src="../presentation/img/a-floor-bill.jpg" alt="الشاشة الرئيسية في برنامج Beyond IT" loading="lazy"></a>
   <div class="row" style="margin-top:16px">
-    <a class="button" href="presentation/">🖥️ افتح العرض الكامل (25 شريحة)</a>
-    <a class="button ghost" href="../presentation/PS-Cafe-presentation-ar.pdf">📄 نزّله PDF</a>
+    <a class="button" href="presentation/">🖥️ افتح العرض الكامل (28 شريحة)</a>
+    <a class="button ghost" href="presentation/PS-Cafe-presentation-ar.pdf">📄 نزّله PDF</a>
   </div>
 
   <h2>بعد التجربة</h2>
