@@ -5,34 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Beyond IT — برنامج الكاشير للكافيه والبلايستيشن</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#1a0509">
+<meta name="theme-color" content="#0b1326">
 <meta name="description" content="برنامج كاشير عربي للكافيه والبلايستيشن والمطعم. جرّبه 7 أيام ببلاش، ويشتغل من غير نت.">
 <style>
-  :root { --bg:#1a0509; --panel:#2b0b12; --line:#4a1d27; --text:#fbf1e4; --muted:#dcc4b4; --accent:#f3dcc0; --maroon:#520a15; }
+  :root { --bg:#0b1326; --panel:#141e37; --line:#2e3b59; --text:#f4f7ff; --muted:#aebbd6; --accent:#edb9b1; --maroon:#1d3570; }
   @font-face { font-family:Anton; src:url(presentation/Anton.woff2) format("woff2") }
   * { box-sizing:border-box }
   body { margin:0; font:18px/1.7 "Segoe UI", Tahoma, sans-serif; color:var(--text);
-         background:radial-gradient(1200px 600px at 85% -10%, #6e1222 0, transparent 60%), var(--bg); }
+         background:radial-gradient(1200px 600px at 85% -10%, #2a4a9a 0, transparent 60%), var(--bg); }
   main { max-width:960px; margin:0 auto; padding:40px 20px 80px }
   h1 { font-size:2.6rem; margin:0 0 8px } h2 { font-size:1.6rem; margin:48px 0 16px }
   .lead { color:var(--muted); font-size:1.25rem; margin:0 0 28px }
   .button { display:inline-flex; align-items:center; gap:10px; min-height:64px; padding:0 32px; border-radius:999px;
-            background:var(--accent); color:#3d0710; font-weight:700; font-size:1.25rem; text-decoration:none }
+            background:var(--accent); color:#141e37; font-weight:700; font-size:1.25rem; text-decoration:none }
   .button.ghost { background:transparent; color:var(--text); border:1px solid var(--line) }
   .row { display:flex; flex-wrap:wrap; gap:14px; align-items:center }
   .card { background:var(--panel); border:1px solid var(--line); border-radius:20px; padding:22px }
   .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; counter-reset:s }
   .steps .card::before { counter-increment:s; content:counter(s); display:grid; place-items:center; width:44px; height:44px;
-            border-radius:50%; background:var(--accent); color:#3d0710; font-weight:800; margin-bottom:10px }
+            border-radius:50%; background:var(--accent); color:#141e37; font-weight:800; margin-bottom:10px }
   .muted { color:var(--muted) } .small { font-size:.9rem }
-  code { direction:ltr; display:block; overflow-wrap:anywhere; background:#12030600; border:1px solid var(--line); border-radius:12px; padding:10px 12px; font-size:.85rem }
+  code { direction:ltr; display:block; overflow-wrap:anywhere; background:#0b132600; border:1px solid var(--line); border-radius:12px; padding:10px 12px; font-size:.85rem }
   ul { padding-inline-start:22px } li { margin:6px 0 }
   .preview img { display:block; width:100%; border:1px solid var(--line); border-radius:16px }
-  .brand { display:flex; align-items:center; gap:16px; justify-content:flex-end; color:#f6e3c8; margin-bottom:12px }
+  .brand { display:flex; align-items:center; gap:16px; justify-content:flex-end; color:#edb9b1; margin-bottom:12px }
   .brand .word { font-family:Anton, Impact, sans-serif; font-size:3.2rem; line-height:1 }
   .brand .tag { letter-spacing:.14em; font-size:.95rem; opacity:.9 }
   footer { margin-top:56px; color:var(--muted); font-size:.95rem }
-.lang{position:fixed;top:12px;left:12px;z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(26,5,9,.92);border:1px solid #5a1a26;font-family:Tajawal,"Segoe UI",sans-serif}.lang a{min-height:44px;min-width:64px;display:inline-grid;place-items:center;padding:0 14px;border-radius:999px;color:#fbf1e4;text-decoration:none;font-weight:700;font-size:16px}.lang a[aria-current]{background:#f3dcc0;color:#3d0710}@media (max-width:700px){body > .lang{position:static;margin:12px auto 0;width:max-content}}</style>
+.lang{position:fixed;top:12px;left:12px;z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(11,19,38,.94);border:1px solid #2e3b59;font-family:Tajawal,"Segoe UI",sans-serif}.lang a{min-height:44px;min-width:64px;display:inline-grid;place-items:center;padding:0 14px;border-radius:999px;color:#f4f7ff;text-decoration:none;font-weight:700;font-size:16px}.lang a[aria-current]{background:#edb9b1;color:#141e37}@media (max-width:700px){body > .lang{position:static;margin:12px auto 0;width:max-content}}</style>
 </head>
 <body>
 <nav class="lang" aria-label="اللهجة"><a href="./" hreflang="ar-LY" aria-current="page">ليبي</a><a href="eg/" hreflang="ar-EG">مصري</a><a href="sa/" hreflang="ar-SA">سعودي</a></nav>
@@ -40,11 +40,11 @@
   <header class="brand" dir="ltr"><svg viewBox="12 4 70 100" width="56" height="80" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M20 21 L52 41"/><path d="M23.5 23 V75 L28.5 73"/><path d="M28 9 L60 29 L40 64 L75 71 L36 100 L40 64"/></svg><div><div class="word">Beyond IT</div><div class="tag">Built For What’s Next</div></div></header>
   <p class="lead">برنامج كاشير للكافيه والبلايستيشن والمطعم. الزبون يطلب من تلفونه والكاشير يسمع اسم الطاولة والطلب ويوافق عليه.</p>
   <div class="row">
-    <a class="button" href="https://github.com/beyondit-app/beyondit-app.github.io/releases/download/v1.5.0/BeyondIT-Setup.exe">⬇️ نزّل البرنامج وجرّبه 7 أيام بلاش</a>
+    <a class="button" href="https://github.com/beyondit-app/beyondit-app.github.io/releases/download/v1.5.1/BeyondIT-Setup.exe">⬇️ نزّل البرنامج وجرّبه 7 أيام بلاش</a>
     <a class="button ghost" href="presentation/">🖥️ عرض البرنامج</a>
     <a class="button ghost" href="https://pscafe-demo.azurewebsites.net/?lang=ar-LY">🌐 جرّبه أونلاين</a>
   </div>
-  <p class="muted small">الإصدار <bdi dir="ltr">1.5.0</bdi> · ويندوز 10 ولا 11 (64 بت) · حجم الملف تقريبًا 120 ميجا · فيه البرنامج وقاعدة البيانات (Microsoft SQL Server LocalDB) جاهزين.</p>
+  <p class="muted small">الإصدار <bdi dir="ltr">1.5.1</bdi> · ويندوز 10 ولا 11 (64 بت) · حجم الملف تقريبًا 120 ميجا · فيه البرنامج وقاعدة البيانات (Microsoft SQL Server LocalDB) جاهزين.</p>
 
   <h2>3 خطوات بس</h2>
   <div class="steps">
@@ -60,7 +60,7 @@
       <li>المثبّت غير موقّع بشهادة ناشر. تحقّق من مصدر الملف وبصمته قبل التثبيت.</li>
       <li>باش تتأكد إن الملف اللي نزّلته هو الأصلي، بصمته لازم تكون:</li>
     </ul>
-    <code>SHA-256: AAF0AB05D95A3DDE607157558066675C85B2A23CDFE85DBB54FB50B7CADA1C4C</code>
+    <code>SHA-256: 28464598C3969950A9CC3D93281FB485CBE857A29FB8739F59D8D3CC0882E084</code>
     <p class="muted small">تقدر تشوف بصمة الملف من PowerShell: <span dir="ltr">Get-FileHash .\BeyondIT-Setup.exe</span></p>
   </div>
 
